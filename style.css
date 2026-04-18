@@ -1,0 +1,120 @@
+body{
+background:#cbcfd4;
+font-family:"Segoe UI",sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.title{
+font-weight:700;
+color:#333;
+}
+
+.game-container{
+max-width:500px;
+}
+
+.stats-box{
+background:white;
+padding:15px;
+border-radius:12px;
+display:flex;
+justify-content:space-around;
+align-items:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+margin-bottom:25px;
+}
+
+.stat p{
+margin:0;
+font-size:14px;
+font-weight: 700;
+color:#777;
+}
+
+.stat h4{
+margin:0;
+font-weight:600;
+}
+
+.reset-btn{
+background:linear-gradient(45deg,#6efeb6,#4df778);
+border:none;
+color:white;
+padding:8px 18px;
+border-radius:20px;
+}
+
+.game-board{
+display:grid;
+grid-template-columns:repeat(4,90px);
+gap:15px;
+justify-content:center;
+}
+
+.card-box{
+width:90px;
+height:90px;
+perspective:1000px;
+cursor:pointer;
+}
+
+.card-inner{
+position:relative;
+width:100%;
+height:100%;
+transition:transform 0.6s;
+transform-style:preserve-3d;
+}
+
+.card-box.flip .card-inner{
+transform:rotateY(180deg);
+}
+
+.card-front,
+.card-back{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:12px;
+display:flex;
+align-items:center;
+justify-content:center;
+backface-visibility:hidden;
+box-shadow:0 6px 15px rgba(0,0,0,0.08);
+}
+
+.card-front{
+background:#eef2f7;
+}
+
+.card-back{
+background:white;
+transform:rotateY(180deg);
+font-size:35px;
+color:#4df772;
+}
+
+.matched .card-back{
+background: white;
+color:#2f9e44;
+}
+
+.win-box{
+border-radius:15px;
+}
+
+.trophy{
+font-size:50px;
+}
+
+.play-btn{
+background:linear-gradient(45deg,#6efeb6,#4df778);
+border:none;
+font-weight: 700;
+color:white;
+padding:10px 25px;
+border-radius:25px;
+}
